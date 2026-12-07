@@ -21,7 +21,7 @@ gem 'sinatra'
 gem 'sinatra-activerecord'
 gem 'sinatra-i18n'
 gem 'sqlite3', '~> 1.3.6'
-gem 'thin', '~> 1.7.2'
+gem 'thin', '~> 1.8.2'
 gem 'tux'
 
 group :test do
